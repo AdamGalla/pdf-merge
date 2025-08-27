@@ -1,0 +1,11 @@
+[project]
+name = "pdf-merge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.2.6",
+    "pymupdf>=1.25.5",
+    "pypdf>=5.5.0",
+]
